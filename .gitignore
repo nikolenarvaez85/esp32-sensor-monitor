@@ -1,0 +1,21 @@
+# Flutter
+.flutter-plugins
+.flutter-plugins-dependencies
+.dart_tool/
+.idea/
+.project
+.packages
+build/
+
+# Archivos específicos del sistema operativo
+.DS_Store
+
+# Registros y artefactos
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Archivos de configuración del editor
+.vscode/
+!.vscode/settings.json
